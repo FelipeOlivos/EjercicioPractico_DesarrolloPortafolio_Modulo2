@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Felipe Olivos Salas">
+    <meta name="description" content="Galletitas un e-commerce de venta galletas.">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <title>Galletitas - Chispas de chocolate</title>
+
+    <!-- Google Fonts 1-->    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+CZ:wght@100..400&display=swap" rel="stylesheet">
+    <!-- Google Fonts 2-->  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&display=swap" rel="stylesheet">
+    <!-- Google Fonts 3-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+     
+    <!-- Bootstrap CDN-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Bootstrap - Icons - CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- CSS Master -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/productos.css">
+    <!-- Popper: Positioning tooltips and popovers -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    
+</head>
+<body class="body--bg"> 
+
+    <div class="main-navbar shadow-sm sticky-top bg-pink-100">
+        <!-- Inicio__top-navbar 1 -->
+        <div class="top-navbar d-none d-sm-none d-md-block d-lg-block">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-2 my-auto d-none d-sm-none d-md-block d-lg-block">
+                        <h5 class="brand-name playwrite-cz-400 font-color-pink-800">Galletitas</h5>
+                    </div>
+                    <div class="col-md-5 my-auto">
+                        <form role="search">
+                            <div class="input-group">
+                                <input type="search" placeholder="Search your product" class="form-control" />
+                                <button class="btn bg-white" type="submit">
+                                    <i class="bi bi-search"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="col-md-5 my-auto">
+                        <ul class="nav justify-content-end poppins-semibold">
+                            
+                            <li class="nav-item">
+                                <!-- <a class="nav-link font-color-pink-800" href="#">
+                                    <i class="bi bi-handbag-fill"></i> Bolsita (0)
+                                </a> -->
+                                <button class="nav-link font-color-pink-800" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">
+                                    <i class="bi bi-handbag-fill"></i> Bolsita (1)
+                                </button>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link font-color-pink-800" href="#">
+                                    <i class="bi bi-heart-fill"></i> Lista de deseos (0)
+                                </a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle font-color-pink-800" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-person-fill"></i> Usuario 
+                                </a>
+                                <ul class="dropdown-menu poppins-regular" aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item  font-color-pink-800" href="#"><i class="bi bi-person-fill"></i> Profile</a></li>
+                                    <li><a class="dropdown-item  font-color-pink-800" href="#"><i class="bi bi-list-ul"></i> My Orders</a></li>
+                                    <li><a class="dropdown-item  font-color-pink-800" href="#"><i class="bi bi-heart-fill"></i> My Wishlist</a></li>
+                                    <li><a class="dropdown-item  font-color-pink-800" href="#"><i class="bi bi-handbag-fill"></i> My Cart</a></li>
+                                    <li><a class="dropdown-item  font-color-pink-800" href="#"><i class="bi bi-box-arrow-right"></i> Logout</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- FIN__top-navbar 1 -->
+
+        <!-- Inicio__top-navbar 2 Modo - Mobile -->
+        <div class="top-navbar d-block d-sm-block d-md-none d-lg-none">
+            <div class="container-fluid">
+                <div class="row pt-3">
+                    <div class="col-md-2 my-auto d-none d-sm-none d-md-block d-lg-block">
+                        <h5 class="brand-name playwrite-cz-400">Galletitas</h5>
+                    </div>
+                    <div class="col-md-5 my-auto">
+                        <form role="search">
+                            <div class="input-group">
+                                <input type="search" placeholder="Search your product" class="form-control" />
+                                <button class="btn bg-white" type="submit">
+                                    <i class="bi bi-search"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="col-md-5 my-auto">
+                        <ul class="nav justify-content-center poppins-semibold">
+                            
+                            <li class="nav-item">
+                                <button class="nav-link font-color-pink-800" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">
+                                    <i class="bi bi-handbag-fill"></i> (1)
+                                </button>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link font-color-pink-800" href="#">
+                                    <i class="bi bi-heart-fill"></i> (0)
+                                </a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle font-color-pink-800" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-person-fill"></i>  
+                                </a>
+                                <ul class="dropdown-menu poppins-regular" aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item  font-color-pink-800" href="#"><i class="bi bi-person-fill"></i> Profile</a></li>
+                                    <li><a class="dropdown-item  font-color-pink-800" href="#"><i class="bi bi-list-ul"></i> My Orders</a></li>
+                                    <li><a class="dropdown-item  font-color-pink-800" href="#"><i class="bi bi-heart-fill"></i> My Wishlist</a></li>
+                                    <li><a class="dropdown-item  font-color-pink-800" href="#"><i class="bi bi-handbag-fill"></i> My Cart</a></li>
+                                    <li><a class="dropdown-item  font-color-pink-800" href="#"><i class="bi bi-box-arrow-right"></i> Logout</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- FIN__top-navbar 2 Modo - Mobile -->
+
+        <nav class="navbar navbar-expand-lg bg-pink-300">
+            <div class="container-fluid">
+                <!--  -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <!--  -->
+                <a id="navbar-brand-main" class="navbar-brand d-block d-sm-block d-md-none d-lg-none playwrite-cz-400 font-color-pink-800" href="../index.html">
+                    Galletitas
+                </a>
+                <div class="collapse navbar-collapse pt-1 pb-1" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link navbar__nav-link--a" href="../index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link navbar__nav-link--a" href="#">Todas las Galletitas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link navbar__nav-link--a" href="#">Recién llegadas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link navbar__nav-link--a" href="#">Galletitas destacadas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link navbar__nav-link--a" href="#">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <main>
+        
+        <!-- Acumulación de productos -->
+        <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasWithBothOptionsLabel"><i class="bi bi-handbag-fill"></i> Bolsita - Cantidad de productos: 1</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <hr>
+            <div class="d-flex offcanvas-body">
+                <div class="d-flex flex-column justify-content-between">
+                    <div class="d-flex justify-content-between">
+                        <div class="offcanvas__cart--bloque-img">
+                            <img class="offcanvas__cart--img" src="../assets/image/1.png" alt="">
+                        </div>
+                        <div class="offcanvas__cart--bloque-descripcion d-flex flex-column">
+                            <span class="__brand poppins-light">Galletitas</span>
+                            <span class="__title poppins-semibold mt-1">Chispas de chocolate</span>
+                            <span class="__description poppins-regular mt-1">Galleta con chispas de chocolate.</span>
+                            <span class="__peso poppins-regular mt-1">100gr.</span>
+                            <div class="d-flex justify-content-start">
+                                <span class="poppins-regular font-color-red-500">$1290</span>
+                                <span class="__descuento poppins-regular"><del>$1590</del></span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-baseline">
+                                <div class="smart-cart-quantity-selector d-flex justify-content-evenly">
+                                    <button class="smart-cart-quantity-selector-button btn btn-dark" type="button" aria-disabled="false">
+                                        <svg width="8" height="2" viewBox="0 0 8 2">
+                                            <path fill="currentColor" d="M0 0h8v2H0z"></path>
+                                        </svg>
+                                    </button>
+                                    <input class="smart-cart-quantity-selector-input form-control text-center" autocomplete="off" type="text" inputmode="numeric" data-line="1" size="2" placeholder="1">
+                                    <button class="smart-cart-quantity-selector-button btn btn-dark" type="button" aria-disabled="false">
+                                        <svg width="8" height="8" viewBox="0 0 8 8">
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M3 5v3h2V5h3V3H5V0H3v3H0v2h3z" fill="currentColor"></path>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div>
+                                    <span class="">
+                                        <a class="__eliminar poppins-regular" href=""><i class="bi bi-trash3-fill"></i> Eliminar</a>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="offcanvas__cart--bloque-precio d-flex flex-column">
+                            <span class="poppins-regular font-color-red-500">$1290</span>
+                            <span class="poppins-regular"><del>$1590</del></span>
+                        </div>
+                    </div>
+                    <hr>
+                    <div id="" class="smart-cart-footer">
+                        <div class="d-flex justify-content-between">
+                            <div>
+                                <span class="poppins-regular">Ahorro: </span>
+                            </div>
+                            <div class="">
+                                <span class="poppins-regular">-$300</span>
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <div>
+                                <span class="poppins-semibold">Subtotal: </span>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                                <span class="poppins-semibold font-color-red-500">$1290</span>
+                                <span class="poppins-semibold ml-10px"><del>$1590</del></span>
+                            </div>
+                        </div>
+                        <div class="container-fluid">
+                            <button type="button" onclick="location.href='../checkout.html';" class="btn btn-dark smart-cart-footer__btn--checkout mt-3 mb-3">
+                                Checkout:  $1290
+                            </button>
+                        </div>
+                        <div class="smart-cart-shipping-note">
+                            <p class="text-center">
+                                El envío se calcula al finalizar la compra.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!--INICIO estructura del producto -->
+
+        <div class="container-fluid mt-5 mb-5 poppins-light text-center font-color-pink-800">
+            <p>
+                Inicio / Galletitas / Chispas de chocolate
+            </p>
+        </div>
+
+        <div class="container-fluid">
+            <div class="product row">
+                <section class="img col-sm-5">
+                    <img src="../assets/image/1.png" alt="" class="img__product">
+                </section>
+                <section class="d-flex flex-column justify-content-between col-sm-7">
+                    <div id="titulo-principal-1" class="">
+                        <h1 class="__tittle_h1 playwrite-cz-400 text-center font-color-pink-800">Chispas de chocolate</h1>
+                        <p class="playwrite-no-300 text-center font-color-pink-800">El encanto de degustar</p>
+
+                    </div>
+                    <div>
+                        <p class="poppins-regular font-color-pink-800">La mejor galleta con chispas de chocolate para acompañar momentos increibles y compartir en familia.</p>
+                    </div>
+                    <div class="d-flex justify-content-start align-items-center poppins-regular">
+                        <span class="precio__product font-color-pink-800">
+                            $1290
+                        </span>
+                        <div class="d-flex flex-column">
+                            <span class="font-color-pink-800">
+                                <del>$1590</del>
+                            </span>
+                            <span class="font-color-pink-300">
+                                ahorra $300
+                            </span>
+                        </div>
+                    </div>
+                    <div class="">
+                        <div class="d-flex flex-row">
+                            <div class="product-quantity">
+                                <button class="product-quantity__minus qty-minus btn btn-light disabled" aria-label="Reducir cantidad" role="button"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 5V7H0L1.19209e-07 5L12 5Z" fill="black" style="stroke:none"></path></svg></button>
+                                <label for="" class="visually-hidden">Cantidad</label>
+                                <input type="number" name="quantity" value="1" min="1" max="999" class="form-control product-quantity__selector qty-selector text-center">
+                                <button class="product-quantity__plus qty-plus btn btn-light" aria-label="Aumentar cantidad" role="button" controls="qty-template--17504195051618__main"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 0H7V12H5V0Z" fill="black" style="stroke:none"></path><path d="M12 5V7H0L1.19209e-07 5L12 5Z" fill="black" style="stroke:none"></path></svg></button>
+                            </div>
+                            <div class="">
+                                <!-- <button type="submit" name="add" class="add-to-cart btn btn-dark"> -->
+                                <button class="add-to-cart btn btn-dark" type="submit" name="add" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">
+                                    <span class="button__text"><i class="bi bi-bag-plus-fill"></i> Añadir a la bolsita</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div>
+                            <button type="button" onclick="location.href='../checkout.html';" class="payment-button__button btn btn-dark mt-3">
+                                Comprar ahora
+                            </butto>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+
+
+
+        <!-- Boton hacia arriba -->
+        <button class="scrollToTopBtn">☝️</button>
+    </main>
+
+   <footer class="mt-5">
+        <div class="footer__bg-footer bg-pink-300 pt-4 pb-3">
+            <div class="container">
+                <div class="row poppins-regular">
+                    <div id="resumen-empresa" class="footer-col col-sm-4">
+                        <h5 class="brand-name-footer playwrite-cz-400 font-color-pink-800">Galletitas</h5>
+                        <p class="mt-3 font-justify">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusantium repudiandae placeat minima similique, sapiente optio saepe tenetur ad fugit eaque, voluptatem totam maiores! Voluptate atque ut dolore nesciunt, eveniet rem.</p>
+                    </div>
+                    <div id="direccion-empresa" class="footer-col col-sm-4">
+                        <h5 class="brand-name-footer playwrite-no-400 font-color-pink-800">Dirección</h5>
+                        <p class="mt-3">Casa Matriz: Avenida La torre #5050, El Cerro, Santiago.</p>
+                    </div>
+                    <div id="horario-empresa" class="footer-col col-sm-4">
+                        <h5 class="brand-name-footer playwrite-no-400 font-color-pink-800">Horario</h5>
+                        <p class="mt-3">Lun a Vie: 08:00am - 18:30pm.</p>
+                        <p>Sáb - Dom: cerrado.</p>
+                        <p>Feriados: cerrado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="footer-copyright" class="container-fluid footer__bg-copyright bg-pink-200 pt-3 pb-3">
+            <p class="playwrite-no-200 text-center">
+                Horneado con amor por <a class="font-color-pink-800" href="#">Galletitas.cl</a>
+            </p>
+        </div>
+    </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="../assets/js/scripts.js"></script>
+    <noscript>Tú necesitas habilitar Javascript para ver el sitio web completo.</noscript>
+
+</body>
+</html>

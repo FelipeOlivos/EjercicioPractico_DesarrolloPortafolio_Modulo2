@@ -1,0 +1,125 @@
+.checkout{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+.checkout__form{
+  background-color: var(--bs-pink-200);
+  border-radius: 20px;
+}
+
+.contacto__link{
+  color: #000000;
+}
+
+.entrega{
+    
+}
+
+.entrega__check{
+  border: 1px solid var(--bs-pink-700);
+  padding: 10px 20px;
+  background-color: #FFFFFF;
+}
+
+.entrega__check--envio{
+  border-radius: 10px 10px 0px 0px;
+}
+
+.entrega__check--entrega{
+  border-radius: 0px 0px 10px 10px;
+  margin-top: -1px;
+}
+
+.entrega__input{
+  border: none;
+  display: block;
+  width: 100%;
+}
+
+.entrega__input--rut-factura{
+font-size: 15px;
+}
+
+.pago{
+
+}
+
+.pago__check{
+  border: 1px solid var(--bs-pink-700);
+  padding: 10px 20px;
+  background-color: #FFFFFF;
+}
+
+.pago__check--como-quieras{
+  border-radius: 10px 10px 0px 0px;
+}
+
+.pago__check--tarjeta-de-credito{
+  border-radius: 0px 0px 0px 0px;
+  margin-top: -1px;
+}
+
+.pago__check--mercado-pago{
+  border-radius: 0px 0px 10px 10px;
+  margin-top: -1px;
+}
+
+.pago__check--misma-direccion{
+  border-radius: 10px 10px 0px 0px;
+}
+
+.pago__check--direccion-facturacion-distinta{
+  border-radius: 0px 0px 10px 10px;
+  margin-top: -1px;
+}
+
+.pago__button--btn-checkout{
+  /* Ancho máximo: el botón nunca será más ancho que 300px */
+  max-width: 1000px; 
+  /* Ancho al 100% del contenedor */
+  width: 100%; 
+  /* Para que se comporte como bloque y ocupe el ancho */
+  display: block;
+  border-radius: 30px !important;
+}
+
+/*********** Productos Seleccionados *************/
+
+.prdtcts-slccnds{
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+/* Media QUERIES */
+
+/* // `xs` returns only a ruleset and no media query
+// ... { ... } */
+
+/* // `sm` applies to x-small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) { 
+  .checkout {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+  }
+
+  .prdtcts-slccnds {
+    padding-top: 0;
+    padding-bottom: 3rem;
+ }
+}
+
+/* // `md` applies to small devices (landscape phones, less than 768px) */
+@media (max-width: 767.98px) {  }
+
+/* // `lg` applies to medium devices (tablets, less than 992px) */
+@media (max-width: 991.98px) {  }
+
+/* // `xl` applies to large devices (desktops, less than 1200px) */
+@media (max-width: 1199.98px) {  }
+
+/* // `xxl` applies to x-large devices (large desktops, less than 1400px) */
+@media (max-width: 1399.98px) {  }

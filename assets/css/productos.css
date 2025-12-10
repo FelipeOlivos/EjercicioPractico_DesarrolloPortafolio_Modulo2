@@ -1,0 +1,109 @@
+/**************************/
+/*********Productos********/
+/**************************/
+
+/*Bloque*/
+.product{
+
+}
+
+/*Atributos globales*/
+.img{
+
+}
+
+/*Atributo particulares*/
+.img__product{
+  width: 100%;
+}
+
+.precio__product{
+    font-size: 3.5rem;
+}
+
+.product-quantity{
+  display: flex;
+  /* justify-content: start; */
+}
+
+.product-quantity__minus{
+  margin-right: 1rem;
+  border-radius: 30px;
+}
+
+.product-quantity__plus{
+  margin-left: 1rem;
+  border-radius: 30px;
+}
+
+.add-to-cart{
+  margin-left: 1rem;
+  /* Ancho máximo: el botón nunca será más ancho que 300px */
+  max-width: 1000px; 
+  /* Ancho al 100% del contenedor */
+  width: 100%; 
+  /* Para que se comporte como bloque y ocupe el ancho */
+  display: block;
+  border-radius: 30px;
+}
+
+.payment-button__button{
+    /* Ancho máximo: el botón nunca será más ancho que 300px */
+  max-width: 1000px; 
+  /* Ancho al 100% del contenedor */
+  width: 100%; 
+  /* Para que se comporte como bloque y ocupe el ancho */
+  display: block;
+  border-radius: 30px;
+}
+
+/* Media QUERIES */
+
+/* // X-Small devices (portrait phones, less than 576px)
+// No media query for `xs` since this is the default in Bootstrap */
+
+/* // Small devices (0px and up) */
+@media (min-width: 0px) { 
+  .__tittle_h1 {
+    margin-top: 50px;
+  }
+}
+
+/* // Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) { 
+
+}
+
+/* // Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) { 
+    .__tittle_h1 {
+    margin-top: 0;
+  }
+}
+
+/* // Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { 
+    .__tittle_h1 {
+    margin-top: 0;
+  }
+ }
+
+/* // X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { 
+    .__tittle_h1 {
+    margin-top: 0;
+  }
+ }
+
+/* // XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) { 
+    .__tittle_h1 {
+    margin-top: 0;
+  }
+ }
+
+
+
+
+
+
